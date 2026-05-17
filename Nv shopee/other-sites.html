@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Other Resources & Updates - Make Money Online</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #FF6B35 0%, #0066CC 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding-top: 20px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+
+        .content {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #FF6B35;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .resource-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            border-color: #667eea;
+        }
+
+        .resource-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .resource-card h3 {
+            color: #333;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .resource-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .resource-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF6B35 0%, #0066CC 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .resource-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+        }
+
+        .updates-section {
+            background: #FFF3E0;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border-left: 5px solid #FF6B35;
+        }
+
+        .updates-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+
+        .update-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #FF6B35;
+            display: flex;
+            gap: 15px;
+        }
+
+        .update-date {
+            background: #FF6B35;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: 700;
+            white-space: nowrap;
+            min-width: fit-content;
+        }
+
+        .update-content h4 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .update-content p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .newsletter-box {
+            background: linear-gradient(135deg, #FF6B35 0%, #0066CC 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .newsletter-box h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-box p {
+            margin-bottom: 20px;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .newsletter-input {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            min-width: 250px;
+        }
+
+        .newsletter-btn {
+            padding: 12px 30px;
+            background: white;
+            color: #FF6B35;
+            border: none;
+            border-radius: 5px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .newsletter-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #FF6B35 0%, #0066CC 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
+        }
+
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #333;
+            border: 2px solid #FF6B35;
+        }
+
+        .btn-secondary:hover {
+            background: #FF6B35;
+            color: white;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .footer p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .resources-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .newsletter-input {
+                min-width: 100%;
+            }
+
+            .update-item {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Additional Resources & Updates</h1>
+            <p>Explore more tools, guides, and communities to accelerate your journey</p>
+        </div>
+
+        <div class="content">
+            <!-- Resources Grid -->
+            <h2 class="section-title">🌐 Recommended Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📱</div>
+                    <h3>WhatsApp Community</h3>
+                    <p>Join our active WhatsApp community to connect with other members, share experiences, and get instant support.</p>
+                    <a href="https://chat.whatsapp.com/YOUR_WHATSAPP_LINK" target="_blank" class="resource-link">Join Now</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">▶️</div>
+                    <h3>YouTube Channel</h3>
+                    <p>Subscribe to our YouTube channel for weekly tutorials, case studies, and insider tips on making money online.</p>
+                    <a href="https://www.youtube.com/channel/YOUR_CHANNEL" target="_blank" class="resource-link">Subscribe</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">✉️</div>
+                    <h3>Email Newsletter</h3>
+                    <p>Get weekly insights, updates, and exclusive offers delivered directly to your inbox every week.</p>
+                    <a href="#newsletter" class="resource-link">Subscribe</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">💼</div>
+                    <h3>LinkedIn Community</h3>
+                    <p>Connect with professionals and entrepreneurs on LinkedIn for networking and business opportunities.</p>
+                    <a href="https://www.linkedin.com/company/YOUR_COMPANY" target="_blank" class="resource-link">Connect</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">🐦</div>
+                    <h3>Twitter Updates</h3>
+                    <p>Follow us on Twitter for daily tips, industry news, and real-time updates about the online business world.</p>
+                    <a href="https://twitter.com/YOUR_HANDLE" target="_blank" class="resource-link">Follow</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">📖</div>
+                    <h3>Blog & Articles</h3>
+                    <p>Read in-depth articles and guides on our blog covering various aspects of online entrepreneurship.</p>
+                    <a href="#blog" class="resource-link">Read More</a>
+                </div>
+            </div>
+
+            <!-- Latest Updates -->
+            <div class="updates-section">
+                <h2>🔔 Latest Updates & News</h2>
+                
+                <div class="update-item">
+                    <div class="update-date">May 2026</div>
+                    <div class="update-content">
+                        <h4>🎉 New Advanced Course Launched</h4>
+                        <p>We've just launched an advanced masterclass with 10 modules covering advanced strategies and scaling techniques. Available exclusively for community members.</p>
+                    </div>
+                </div>
+
+                <div class="update-item">
+                    <div class="update-date">Apr 2026</div>
+                    <div class="update-content">
+                        <h4>📈 Success Stories: 50+ Members Earning $500+</h4>
+                        <p>Read inspiring stories from our community members who have successfully implemented our system and are now earning consistent monthly income.</p>
+                    </div>
+                </div>
+
+                <div class="update-item">
+                    <div class="update-date">Mar 2026</div>
+                    <div class="update-content">
+                        <h4>🚀 Live Masterclass Series Starting Soon</h4>
+                        <p>Join our live interactive masterclass every week where you can ask questions directly to our expert trainers and learn from real-world case studies.</p>
+                    </div>
+                </div>
+
+                <div class="update-item">
+                    <div class="update-date">Feb 2026</div>
+                    <div class="update-content">
+                        <h4>🎁 Special Bonus: Free Tools & Templates</h4>
+                        <p>Community members now get access to exclusive tools, templates, and resources worth $500+ absolutely free when they join.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newsletter Signup -->
+            <div class="newsletter-box" id="newsletter">
+                <h3>📬 Stay Updated With Our Newsletter</h3>
+                <p>Get exclusive tips, success stories, and special offers delivered to your inbox every week. Join thousands of members who are already earning!</p>
+                <form class="newsletter-form" onsubmit="handleNewsletterSignup(event)">
+                    <input 
+                        type="email" 
+                        class="newsletter-input" 
+                        placeholder="Enter your email address" 
+                        required
+                    >
+                    <button type="submit" class="newsletter-btn">Subscribe Now</button>
+                </form>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="button-group">
+                <a href="masterclass.html" class="btn btn-secondary">
+                    ← Back to Masterclass
+                </a>
+                <a href="index.html" class="btn btn-primary">
+                    ← Back to Home
+                </a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Make Money Online. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </div>
+
+    <script>
+        function handleNewsletterSignup(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            
+            // Here you can add code to send the email to your backend
+            alert('Thank you for subscribing! Check your email for confirmation.');
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>

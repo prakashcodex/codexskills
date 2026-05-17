@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Money Online - 3 Simple Steps</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #FF6B35 0%, #0066CC 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .heading-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .heading-section h1 {
+            font-size: 28px;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .heading-section h1 span {
+            color: #FF6B35;
+            font-weight: 800;
+        }
+
+        .form-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .form-section h2 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+
+        input[type="text"]:focus,
+        select:focus {
+            outline: none;
+            border-color: #FF6B35;
+            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+        }
+
+        select {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 20px;
+            padding-right: 40px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #FF6B35 0%, #0066CC 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .success-message {
+            display: none;
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px;
+            }
+
+            .heading-section h1 {
+                font-size: 22px;
+            }
+
+            .form-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heading-section">
+            <h1>If you are a <span>student, housewife, working professional, or unemployed person</span></h1>
+            <h1>who wants to learn the art of <span>making money online</span> easily in <span>3 steps</span> by working <span>2-3 hours daily</span></h1>
+        </div>
+
+        <div class="form-section">
+            <h1>Get Started Today</h1>
+            <form id="contactForm" name="contact-form" method="POST" action="masterclass.html" netlify>
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Enter your full name" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="whatsapp">WhatsApp Number *</label>
+                    <input 
+                        type="text" 
+                        id="whatsapp" 
+                        name="whatsapp" 
+                        placeholder="Enter your WhatsApp number (with country code)" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="profession">Profession *</label>
+                    <select id="profession" name="profession" required>
+                        <option value="">-- Select your profession --</option>
+                        <option value="student">Student</option>
+                        <option value="housewife">Housewife</option>
+                        <option value="working-professional">Working Professional</option>
+                        <option value="unemployed">Unemployed</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+                <div class="success-message" id="successMessage">
+                    ✓ Thank you! We'll contact you soon on WhatsApp.
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Format WhatsApp number input
+        document.getElementById('whatsapp').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/[^0-9+\-()]/g, '');
+            e.target.value = value;
+        });
+
+        // Validate form before submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            const whatsapp = document.getElementById('whatsapp').value.trim();
+
+            // Validate WhatsApp number (basic validation)
+            if (!/^[+]?[0-9\s\-()]+$/.test(whatsapp)) {
+                e.preventDefault();
+                alert('Please enter a valid WhatsApp number');
+                return;
+            }
+        });
+    </script>
+</body>
+</html>
